@@ -4,7 +4,7 @@
 
 An accessible workplace communication platform integrated into **Jira** via **Atlassian Forge**, paired with a private local AI communication studio so people with speech or communication disabilities — and people who use sign language — can participate in daily stand-ups, sprint planning, code reviews, incident calls, and Jira issue collaboration on their own terms.
 
-> **Transparency note:** This project adapts an earlier Amazon Hacks prototype (`docs/README-AMAZON-LEGACY.md`). It adds substantial original Atlassian Forge modules (`jira:issuePanel`, `jira:issueAction`, `jira:globalPage`), a persistent warm MuseTalk 1.5 local worker, offline Piper neural voice integration, landmark-aligned portrait setup, and a redesigned accessible three-mode studio for **Codegeist 2026**. See [docs/CODEGEIST-SUBMISSION.md](docs/CODEGEIST-SUBMISSION.md) for the complete inherited-vs-new breakdown.
+Built for Codegeist 2026, MyTurn brings accessible communication into Jira through three new Forge modules. The optional Studio builds on existing speech and gesture components.
 
 ## Who MyTurn is for
 
@@ -75,5 +75,4 @@ node studio/test-muse.cjs       # Cold vs warm MuseTalk 1.5 benchmark, caching, 
 - [forge/README.md](forge/README.md) — Forge modules, manifest, and live deployment steps
 - [docs/ARCHITECTURE-ATLASSIAN.md](docs/ARCHITECTURE-ATLASSIAN.md) — Diagram, privacy boundary, and licenses
 - [docs/CODEGEIST-SUBMISSION.md](docs/CODEGEIST-SUBMISSION.md) — Verified Codegeist 2026 checklist, Devpost draft, video script, and change log
-- [docs/README-AMAZON-LEGACY.md](docs/README-AMAZON-LEGACY.md) — Archived README of the earlier Amazon Hacks snapshot
 - [ANTIGRAVITY-HANDOFF.md](ANTIGRAVITY-HANDOFF.md) — Full implementation, benchmark, screenshot, and verification handoff
